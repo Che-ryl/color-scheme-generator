@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <form id="color-form">
+        <label for="color-input"></label>
+        <input type="color" id ="color-input" name="color" value="#f55a5a">
+        <label for="color-scheme"></label>
+        <select id="color-scheme" name="schemes">
+            <option value="Monochrome">Monochrome</option>
+            <option value="Monochrome-dark">Monochrome Dark</option>
+            <option value="Monochrome-light">Monochrome Light</option>
+            <option value="Analogic">Analogic</option>
+            <option value="Complement">Complement</option>
+            <option value="Analogic-complement">Analogic-complement</option>
+            <option value="Triad">Triad</option>
+        </select>
+        <button type="submit" id="get-color-scheme" value="Get colour scheme" name="get-color-scheme">Get color scheme</button>
+    </form>
+    <div id="color-scheme-container"></div>
+    <div id="sample"></div>
+    <script src="index.js"></script>    
+</body>
+</html>
